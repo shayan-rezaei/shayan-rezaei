@@ -42,31 +42,41 @@ My core toolkit is **React, Next.js**. I care about the details behind a great e
   <img src="https://skillicons.dev/icons?i=html,css,tailwind,js,ts,react,next,git,github&amp;theme=dark&amp;perline=9" alt="HTML, CSS, Tailwind CSS, JavaScript, TypeScript, React, Next.js, Git, and GitHub" />
 </p>
 
-
----
-
-## 🚀 Selected work
-
-<p align="center">
-  <a href="https://github.com/shayan-rezaei/ticket-system-frontend"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=shayan-rezaei&amp;repo=ticket-system-frontend&amp;theme=transparent&amp;hide_border=true&amp;bg_color=0B1020&amp;title_color=67E8F9&amp;text_color=CBD5E1" alt="Ticket system frontend repository" /></a>
-  <a href="https://github.com/shayan-rezaei/ticket-system-backend"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=shayan-rezaei&amp;repo=ticket-system-backend&amp;theme=transparent&amp;hide_border=true&amp;bg_color=0B1020&amp;title_color=67E8F9&amp;text_color=CBD5E1" alt="Ticket system backend repository" /></a>
-  <a href="https://github.com/shayan-rezaei/shopping-cart"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=shayan-rezaei&amp;repo=shopping-cart&amp;theme=transparent&amp;hide_border=true&amp;bg_color=0B1020&amp;title_color=67E8F9&amp;text_color=CBD5E1" alt="Shopping cart repository" /></a>
-  <a href="https://github.com/shayan-rezaei/dashboard"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=shayan-rezaei&amp;repo=dashboard&amp;theme=transparent&amp;hide_border=true&amp;bg_color=0B1020&amp;title_color=67E8F9&amp;text_color=CBD5E1" alt="Dashboard repository" /></a>
-</p>
-
-<p align="center"><a href="https://github.com/shayan-rezaei?tab=repositories">Explore all repositories →</a></p>
-
 ---
 
 ## 📊 GitHub at a glance
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=shayan-rezaei&amp;show_icons=true&amp;hide_border=true&amp;rank_icon=github&amp;bg_color=0B1020&amp;title_color=67E8F9&amp;icon_color=A78BFA&amp;text_color=CBD5E1" alt="GitHub stats" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shayan-rezaei&amp;layout=compact&amp;hide_border=true&amp;langs_count=6&amp;bg_color=0B1020&amp;title_color=67E8F9&amp;text_color=CBD5E1" alt="Most used languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=shayan-rezaei&amp;show_icons=true&amp;hide_border=true&amp;rank_icon=github&amp;bg_color=0B1020&amp;title_color=67E8F9&amp;icon_color=A78BFA&amp;text_color=CBD5E1" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=shayan-rezaei&amp;show_icons=true&amp;hide_border=true&amp;rank_icon=github&amp;bg_color=F8FAFC&amp;title_color=0284C7&amp;icon_color=7C3AED&amp;text_color=1E293B" />
+    <img height="175" src="https://github-readme-stats.vercel.app/api?username=shayan-rezaei&amp;show_icons=true&amp;hide_border=true&amp;rank_icon=github&amp;bg_color=F8FAFC&amp;title_color=0284C7&amp;icon_color=7C3AED&amp;text_color=1E293B" alt="GitHub stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=shayan-rezaei&amp;layout=compact&amp;hide_border=true&amp;langs_count=6&amp;bg_color=0B1020&amp;title_color=67E8F9&amp;text_color=CBD5E1" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=shayan-rezaei&amp;layout=compact&amp;hide_border=true&amp;langs_count=6&amp;bg_color=F8FAFC&amp;title_color=0284C7&amp;text_color=1E293B" />
+    <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shayan-rezaei&amp;layout=compact&amp;hide_border=true&amp;langs_count=6&amp;bg_color=F8FAFC&amp;title_color=0284C7&amp;text_color=1E293B" alt="Most used languages" />
+  </picture>
 </p>
 
 <p align="center">
-  <img width="72%" src="https://streak-stats.demolab.com?user=shayan-rezaei&amp;theme=transparent&amp;hide_border=true&amp;background=0B1020&amp;ring=67E8F9&amp;fire=A78BFA&amp;currStreakLabel=67E8F9&amp;sideLabels=CBD5E1&amp;dates=94A3B8" alt="GitHub contribution streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=shayan-rezaei&amp;hide_border=true&amp;background=0B1020&amp;ring=67E8F9&amp;fire=A78BFA&amp;currStreakLabel=67E8F9&amp;currStreakNum=F8FAFC&amp;sideNums=E2E8F0&amp;sideLabels=CBD5E1&amp;dates=94A3B8" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=shayan-rezaei&amp;hide_border=true&amp;background=F8FAFC&amp;ring=0284C7&amp;fire=7C3AED&amp;currStreakLabel=0284C7&amp;currStreakNum=0F172A&amp;sideNums=1E293B&amp;sideLabels=334155&amp;dates=64748B" />
+    <img height="175" src="https://streak-stats.demolab.com?user=shayan-rezaei&amp;hide_border=true&amp;background=F8FAFC&amp;ring=0284C7&amp;fire=7C3AED&amp;currStreakLabel=0284C7&amp;currStreakNum=0F172A&amp;sideNums=1E293B&amp;sideLabels=334155&amp;dates=64748B" alt="GitHub contribution streak" />
+  </picture>
+</p>
+
+---
+
+### 💬 Developer Quote
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://quotes-github-readme.vercel.app/api?type=horizontal&amp;theme=tokyonight" />
+    <source media="(prefers-color-scheme: light)" srcset="https://quotes-github-readme.vercel.app/api?type=horizontal&amp;theme=default" />
+    <img src="https://quotes-github-readme.vercel.app/api/quote?type=horizontal&amp;theme=default" alt="Random Developer Quote" />
+  </picture>
 </p>
 
 ## 🐍 Contribution Snake
