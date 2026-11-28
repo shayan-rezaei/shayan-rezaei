@@ -1,9 +1,9 @@
 <h1 align="center">👋 Hey, I’m Shayan Rezaei</h1>
 <p align="center"><strong>Frontend Developer | React · Next.js</strong></p>
 <p align="center">
-  <a href="https://www.linkedin.com/in/shayan-rezaei-dev"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:shayanrezaei.dev@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
-  <a href="https://t.me/shayanrezaei79"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" alt="Telegram" /></a>
+  <a href="https://www.linkedin.com/in/shayan-rezaei-dev"><img src="https://img.shields.io/badge/Connect_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://t.me/shayanrezaei79"><img src="https://img.shields.io/badge/Message_on-Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="mailto:shayanrezaei.dev@gmail.com"><img src="https://img.shields.io/badge/Send_an-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 <p align="center">
