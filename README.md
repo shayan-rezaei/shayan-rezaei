@@ -16,7 +16,7 @@
 
 I’m a frontend developer focused on the React ecosystem. I enjoy turning product ideas into interfaces that feel natural to use: clear, responsive, and thoughtfully crafted.
 
-My core toolkit is **React, Next.js, TypeScript, and Tailwind CSS**. I care about the details behind a great experience: accessible interactions, reusable components, predictable state, and fast pages.
+My core toolkit is **React, Next.js**. I care about the details behind a great experience: accessible interactions, reusable components, predictable state, and fast pages.
 
 <p align="center"><sub>MY UI COMPASS</sub><br /><strong>Clarity → Consistency → Performance → Polish</strong></p>
 
