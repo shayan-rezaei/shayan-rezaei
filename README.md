@@ -1,5 +1,5 @@
 <h1 align="center">👋 Hey, I’m Shayan Rezaei</h1>
-<p align="center"><strong>Frontend Developer · React · Next.js · TypeScript</strong></p>
+<p align="center"><strong>Frontend Developer · React · Next.js</strong></p>
 <p align="center">
   <a href="https://www.linkedin.com/in/shayan-rezaei-dev"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:shayanrezaei.dev@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=17&amp;duration=2800&amp;pause=900&amp;color=67E8F9&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=45&amp;lines=Building+clear%2C+fast+web+experiences;React+%E2%80%A2+Next.js+%E2%80%A2+TypeScript;Thoughtful+interfaces.+Maintainable+code." alt="Building clear, fast web experiences with React, Next.js, and TypeScript" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=17&amp;duration=2800&amp;pause=900&amp;color=67E8F9&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=45&amp;lines=Building+clear%2C+fast+web+experiences;React+%E2%80%A2+Next.js+%E2%80%A2+TypeScript;Thoughtful+interfaces.+Maintainable+code." alt="Building clear, fast web experiences with React, Next.js" />
 </p>
 
 ---
