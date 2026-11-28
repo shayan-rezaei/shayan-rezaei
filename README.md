@@ -75,9 +75,11 @@ My core toolkit is **React, Next.js**. I care about the details behind a great e
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://quotes-github-readme.vercel.app/api?type=horizontal&amp;theme=tokyonight" />
     <source media="(prefers-color-scheme: light)" srcset="https://quotes-github-readme.vercel.app/api?type=horizontal&amp;theme=default" />
-    <img src="https://quotes-github-readme.vercel.app/api/quote?type=horizontal&amp;theme=default" alt="Random Developer Quote" />
+    <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&amp;theme=default" alt="Random Developer Quote" />
   </picture>
 </p>
+
+---
 
 ## 🐍 Contribution Snake
 
