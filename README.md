@@ -1,5 +1,5 @@
 <h1 align="center">👋 Hey, I’m Shayan Rezaei</h1>
-<p align="center"><strong>Frontend Developer | React · Next.js</strong></p>
+<p align="center"><strong>Front-End Developer | React • Next.js</strong></p>
 <p align="center">
   <a href="https://www.linkedin.com/in/shayan-rezaei-dev"><img src="https://img.shields.io/badge/Connect_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://t.me/shayanrezaei79"><img src="https://img.shields.io/badge/Message_on-Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
@@ -14,7 +14,7 @@
 
 ## 🧑‍💻 About me
 
-I’m a frontend developer focused on the React ecosystem. I enjoy turning product ideas into interfaces that feel natural to use: clear, responsive, and thoughtfully crafted.
+I’m a front-end developer focused on the React ecosystem. I enjoy turning product ideas into interfaces that feel natural to use: clear, responsive, and thoughtfully crafted.
 
 My core toolkit is **React, Next.js**. I care about the details behind a great experience: accessible interactions, reusable components, predictable state, and fast pages.
 
@@ -25,14 +25,14 @@ My core toolkit is **React, Next.js**. I care about the details behind a great e
 <table>
   <tr>
     <td width="33%"><strong>🧭 Product-minded UI</strong><br />Clear flows and interfaces that make the next step obvious.</td>
-    <td width="33%"><strong>🧱 Frontend foundations</strong><br />Reusable components and state that stays easy to reason about.</td>
+    <td width="33%"><strong>🧱 front-end foundations</strong><br />Reusable components and state that stays easy to reason about.</td>
     <td width="33%"><strong>⚡ Quality in the details</strong><br />Accessible interactions, responsive layouts, and performance.</td>
   </tr>
 </table>
 
 ### 🌱 Currently exploring
 
-**Next.js App Router performance** and modern UI patterns. I’m also open to thoughtful frontend collaborations and open-source projects.
+**Next.js App Router performance** and modern UI patterns. I’m also open to thoughtful front-end collaborations and open-source projects.
 
 ---
 
