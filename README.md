@@ -36,7 +36,7 @@ My core toolkit is **React, Next.js**. I care about the details behind a great e
 
 ---
 
-## 🛠️ Toolkit
+## 🛠️ Tech Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,tailwind,js,ts,react,next,git,github&amp;theme=dark&amp;perline=9" alt="HTML, CSS, Tailwind CSS, JavaScript, TypeScript, React, Next.js, Git, and GitHub" />
@@ -44,7 +44,7 @@ My core toolkit is **React, Next.js**. I care about the details behind a great e
 
 ---
 
-## 📊 GitHub at a glance
+## 📊 GitHub Stats
 
 <p align="center">
   <picture>
