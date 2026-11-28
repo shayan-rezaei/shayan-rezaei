@@ -1,5 +1,5 @@
 <h1 align="center">👋 Hey, I’m Shayan Rezaei</h1>
-<p align="center"><strong>Front-End Developer | React · Next.js</strong></p>
+<p align="center"><strong>Front-End Developer | React • Next.js</strong></p>
 <p align="center">
   <a href="https://www.linkedin.com/in/shayan-rezaei-dev"><img src="https://img.shields.io/badge/Connect_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://t.me/shayanrezaei79"><img src="https://img.shields.io/badge/Message_on-Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
