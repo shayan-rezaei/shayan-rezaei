@@ -66,7 +66,7 @@ My core toolkit is **React, Next.js**. I care about the details behind a great e
 
 ---
 
-## 💬 Developers Quote
+## 💬 Random Quote
 
 <p align="center">
   <picture>
