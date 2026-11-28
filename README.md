@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=17&amp;duration=2800&amp;pause=900&amp;color=67E8F9&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=45&amp;lines=Building+clear%2C+fast+web+experiences;React+%E2%80%A2+Next.js+%E2%80%A2+TypeScript;Thoughtful+interfaces.+Maintainable+code." alt="Building clear, fast web experiences with React, Next.js" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=17&amp;duration=2800&amp;pause=900&amp;color=67E8F9&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=45&amp;lines=Building+clear%2C+fast+web+experiences;React+%E2%80%A2+Next.js;Thoughtful+interfaces.+Maintainable+code." alt="Building clear, fast web experiences with React, Next.js" />
 </p>
 
 ---
