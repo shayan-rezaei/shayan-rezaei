@@ -1,88 +1,75 @@
-<div align="center">
-
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:61DAFB&height=180&section=header&text=Shayan%20Rezaei&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Front-End%20Developer&descAlignY=58&descSize=18" width="100%" alt="Header Banner" />
-
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=61DAFB&center=true&vCenter=true&width=850&height=45&lines=%F0%9F%91%8B+Welcome+to+my+GitHub+profile!;%E2%9A%9B%EF%B8%8F+Crafting+modern+web+apps+with+React+%26+Next.js;%F0%9F%8E%AF+Clean+Code+%7C+High+Performance+%7C+Modern+UI" alt="Typing SVG" />
-
-</div>
-
----
-
-### 📫 Let's Connect
+<h1 align="center">👋 Hey, I’m Shayan Rezaei</h1>
+<p align="center"><strong>Frontend Developer · React · Next.js · TypeScript</strong></p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/shayan-rezaei-dev"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:shayanrezaei.dev@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
+  <a href="https://t.me/shayanrezaei79"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" alt="Telegram" /></a>
+</p>
 
 <p align="center">
-  <a href="https://t.me/shayanrezaei79" target="_blank">
-    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
-  </a>
-  <a href="https://instagram.com/shayan.rezaei79" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=shayanrezaei.dev@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://www.linkedin.com/in/shayan-rezaei-dev" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=17&amp;duration=2800&amp;pause=900&amp;color=67E8F9&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=45&amp;lines=Building+clear%2C+fast+web+experiences;React+%E2%80%A2+Next.js+%E2%80%A2+TypeScript;Thoughtful+interfaces.+Maintainable+code." alt="Building clear, fast web experiences with React, Next.js, and TypeScript" />
 </p>
 
 ---
 
-### 🧑‍💻 About Me
+## 🧑‍💻 About me
 
-- 🎯 **Frontend Developer** focused on building high-performance, modern, and user-centric web applications.
-- 💻 **Tech Stack:** Specialized in **React** & **Next.js** ecosystem, utilizing **TypeScript** for robust codebase development.
-- 🎨 Skilled in **React Router** for routing, data fetching & server state management **React Query**, client state management **Zustand**, UI styling **Tailwind CSS**, and **PWA** implementation.
-- 🌱 Currently deepening my knowledge in advanced **Next.js App Router** performance optimizations and modern UI design patterns.
-- 🤝 Open to collaborating on frontend projects and open-source software.
+I’m a frontend developer focused on the React ecosystem. I enjoy turning product ideas into interfaces that feel natural to use: clear, responsive, and thoughtfully crafted.
 
----
+My core toolkit is **React, Next.js, TypeScript, and Tailwind CSS**. I care about the details behind a great experience: accessible interactions, reusable components, predictable state, and fast pages.
 
-### 🛠️ Tech Stack
+<p align="center"><sub>MY UI COMPASS</sub><br /><strong>Clarity → Consistency → Performance → Polish</strong></p>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,tailwind,js,ts,react,next,git,github&theme=dark" alt="Tech Stack" />
-</p>
+### ✨ What I care about
 
----
+<table>
+  <tr>
+    <td width="33%"><strong>🧭 Product-minded UI</strong><br />Clear flows and interfaces that make the next step obvious.</td>
+    <td width="33%"><strong>🧱 Frontend foundations</strong><br />Reusable components and state that stays easy to reason about.</td>
+    <td width="33%"><strong>⚡ Quality in the details</strong><br />Accessible interactions, responsive layouts, and performance.</td>
+  </tr>
+</table>
 
-### 📊 GitHub Stats
+### 🌱 Currently exploring
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api?username=shayan-rezaei&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api?username=shayan-rezaei&show_icons=true&hide_border=false&count_private=true" />
-    <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=shayan-rezaei&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs?username=shayan-rezaei&layout=compact&theme=tokyonight&hide_border=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs?username=shayan-rezaei&layout=compact&hide_border=false" />
-    <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=shayan-rezaei&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/streak?username=shayan-rezaei&theme=tokyonight&hide_border=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api/streak?username=shayan-rezaei&hide_border=false" />
-    <img src="https://github-readme-stats-fast.vercel.app/api/streak?username=shayan-rezaei&theme=tokyonight&hide_border=true" alt="Streak Stats" />
-  </picture>
-</p>
+**Next.js App Router performance** and modern UI patterns. I’m also open to thoughtful frontend collaborations and open-source projects.
 
 ---
 
-### 💬 Random Dev Quote
+## 🛠️ Toolkit
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
-    <source media="(prefers-color-scheme: light)" srcset="https://quotes-github-readme.vercel.app/api?type=horizontal" />
-    <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev Quote" />
-  </picture>
+  <img src="https://skillicons.dev/icons?i=html,css,tailwind,js,ts,react,next,git,github&amp;theme=dark&amp;perline=9" alt="HTML, CSS, Tailwind CSS, JavaScript, TypeScript, React, Next.js, Git, and GitHub" />
 </p>
+
 
 ---
 
-### 🐍 Contribution Snake
+## 🚀 Selected work
+
+<p align="center">
+  <a href="https://github.com/shayan-rezaei/ticket-system-frontend"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=shayan-rezaei&amp;repo=ticket-system-frontend&amp;theme=transparent&amp;hide_border=true&amp;bg_color=0B1020&amp;title_color=67E8F9&amp;text_color=CBD5E1" alt="Ticket system frontend repository" /></a>
+  <a href="https://github.com/shayan-rezaei/ticket-system-backend"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=shayan-rezaei&amp;repo=ticket-system-backend&amp;theme=transparent&amp;hide_border=true&amp;bg_color=0B1020&amp;title_color=67E8F9&amp;text_color=CBD5E1" alt="Ticket system backend repository" /></a>
+  <a href="https://github.com/shayan-rezaei/shopping-cart"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=shayan-rezaei&amp;repo=shopping-cart&amp;theme=transparent&amp;hide_border=true&amp;bg_color=0B1020&amp;title_color=67E8F9&amp;text_color=CBD5E1" alt="Shopping cart repository" /></a>
+  <a href="https://github.com/shayan-rezaei/dashboard"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=shayan-rezaei&amp;repo=dashboard&amp;theme=transparent&amp;hide_border=true&amp;bg_color=0B1020&amp;title_color=67E8F9&amp;text_color=CBD5E1" alt="Dashboard repository" /></a>
+</p>
+
+<p align="center"><a href="https://github.com/shayan-rezaei?tab=repositories">Explore all repositories →</a></p>
+
+---
+
+## 📊 GitHub at a glance
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=shayan-rezaei&amp;show_icons=true&amp;hide_border=true&amp;rank_icon=github&amp;bg_color=0B1020&amp;title_color=67E8F9&amp;icon_color=A78BFA&amp;text_color=CBD5E1" alt="GitHub stats" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shayan-rezaei&amp;layout=compact&amp;hide_border=true&amp;langs_count=6&amp;bg_color=0B1020&amp;title_color=67E8F9&amp;text_color=CBD5E1" alt="Most used languages" />
+</p>
+
+<p align="center">
+  <img width="72%" src="https://streak-stats.demolab.com?user=shayan-rezaei&amp;theme=transparent&amp;hide_border=true&amp;background=0B1020&amp;ring=67E8F9&amp;fire=A78BFA&amp;currStreakLabel=67E8F9&amp;sideLabels=CBD5E1&amp;dates=94A3B8" alt="GitHub contribution streak" />
+</p>
+
+## 🐍 Contribution Snake
 
 <p align="center">
   <picture>
@@ -91,5 +78,3 @@
     <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" alt="Snake Animation" />
   </picture>
 </p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:61DAFB,100:0A66C2&height=100&section=footer" width="100%" alt="Footer Banner" />
