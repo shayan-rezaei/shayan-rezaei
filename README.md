@@ -65,9 +65,9 @@ I got into front-end because I love the moment when an idea turns into something
 <h3 align="center">Tooling</h3>
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://go-skill-icons.vercel.app/api/icons?i=vscode%2Cgit%2Cgithub%2Cnpm%2Cvite%2Cpostman%2Cfigma%2Cpwa%2Cvercel&theme=dark&perline=12">
-    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=vscode%2Cgit%2Cgithub%2Cnpm%2Cvite%2Cpostman%2Cfigma%2Cpwa%2Cvercel&theme=light&perline=12">
-    <img alt="VS Code, Git, GitHub, npm, Vite, Postman, Figma, PWA, Vercel" src="https://go-skill-icons.vercel.app/api/icons?i=vscode%2Cgit%2Cgithub%2Cnpm%2Cvite%2Cpostman%2Cfigma%2Cpwa%2Cvercel&theme=dark&perline=12">
+    <source media="(prefers-color-scheme: dark)" srcset="https://go-skill-icons.vercel.app/api/icons?i=vscode%2Cgit%2Cgithub%2Cnpm%2Cvite&theme=dark&perline=12">
+    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=vscode%2Cgit%2Cgithub%2Cnpm%2Cvite&theme=light&perline=12">
+    <img alt="VS Code, Git, GitHub, npm, Vite" src="https://go-skill-icons.vercel.app/api/icons?i=vscode%2Cgit%2Cgithub%2Cnpm%2Cvite&theme=dark&perline=12">
   </picture>
 </p>
 
