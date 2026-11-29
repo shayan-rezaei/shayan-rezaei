@@ -62,7 +62,7 @@ I got into front-end because I love the moment when an idea turns into something
   </picture>
 </p>
 
-<h3 align="center">Tooling</h3>
+<h3 align="center">Tools</h3>
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://go-skill-icons.vercel.app/api/icons?i=vscode%2Cgit%2Cgithub%2Cnpm%2Cvite&theme=dark&perline=12">
