@@ -1,10 +1,5 @@
 <h1 align="center">👋 Hey, I’m Shayan Rezaei</h1>
 <p align="center"><strong>Front-End Developer | React • Next.js</strong></p>
-<p align="center">
-  <a href="https://www.linkedin.com/in/shayan-rezaei-dev"><img src="https://img.shields.io/badge/Connect_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://t.me/shayanrezaei79"><img src="https://img.shields.io/badge/Message_on-Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
-  <a href="mailto:shayanrezaei.dev@gmail.com"><img src="https://img.shields.io/badge/Send_an-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=900&color=67E8F9&center=true&vCenter=true&width=760&height=45&lines=Building+clear%2C+fast+web+experiences;React+%E2%80%A2+Next.js;Thoughtful+interfaces.+Maintainable+code." alt="Building clear, fast web experiences with React, Next.js" />
@@ -17,6 +12,8 @@
 I’m a front-end developer focused on the React ecosystem. I enjoy turning product ideas into interfaces that feel natural to use: clear, responsive, and thoughtfully crafted.
 
 My core toolkit is **React, Next.js**. I care about the details behind a great experience: accessible interactions, reusable components, predictable state, and fast pages.
+
+I got into front-end because I love the moment when an idea turns into something people can actually click, use, and enjoy. I still get a small thrill from seeing a rough sketch become a smooth, working interface, and that feeling is what keeps me learning every day.
 
 <p align="center"><sub>MY UI COMPASS</sub><br /><strong>Clarity → Consistency → Performance → Polish</strong></p>
 
@@ -38,11 +35,39 @@ My core toolkit is **React, Next.js**. I care about the details behind a great e
 
 ## 🛠️ Tech Stack
 
+<h3 align="center">Core</h3>
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://go-skill-icons.vercel.app/api/icons?i=html%2Ccss%2Ctailwind%2Cjs%2Cts%2Creact%2Cnext%2Creactrouter%2Ctanstack%2Czustand%2Cpwa%2Cgit&theme=dark&perline=12">
-    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=html%2Ccss%2Ctailwind%2Cjs%2Cts%2Creact%2Cnext%2Creactrouter%2Ctanstack%2Czustand%2Cpwa%2Cgit&theme=light&perline=12">
-    <img alt="HTML, CSS, Tailwind CSS, JavaScript, TypeScript, React, Next.js, React Router, TanStack Query, Zustand, PWA and Git" src="https://go-skill-icons.vercel.app/api/icons?i=html%2Ccss%2Ctailwind%2Cjs%2Cts%2Creact%2Cnext%2Creactrouter%2Ctanstack%2Czustand%2Cpwa%2Cgit&theme=dark&perline=12">
+    <source media="(prefers-color-scheme: dark)" srcset="https://go-skill-icons.vercel.app/api/icons?i=html%2Ccss%2Cjs%2Cts&theme=dark&perline=12">
+    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=html%2Ccss%2Cjs%2Cts&theme=light&perline=12">
+    <img alt="HTML, CSS, JavaScript, TypeScript" src="https://go-skill-icons.vercel.app/api/icons?i=html%2Ccss%2Cjs%2Cts&theme=dark&perline=12">
+  </picture>
+</p>
+
+<h3 align="center">Frameworks & Libraries</h3>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://go-skill-icons.vercel.app/api/icons?i=react%2Cnext%2Ctailwind%2Creactrouter&theme=dark&perline=12">
+    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=react%2Cnext%2Ctailwind%2Creactrouter&theme=light&perline=12">
+    <img alt="React, Next.js, Tailwind CSS, React Router" src="https://go-skill-icons.vercel.app/api/icons?i=react%2Cnext%2Ctailwind%2Creactrouter&theme=dark&perline=12">
+  </picture>
+</p>
+
+<h3 align="center">State & Data</h3>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://go-skill-icons.vercel.app/api/icons?i=tanstack%2Czustand&theme=dark&perline=12">
+    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=tanstack%2Czustand&theme=light&perline=12">
+    <img alt="TanStack Query, Zustand" src="https://go-skill-icons.vercel.app/api/icons?i=tanstack%2Czustand&theme=dark&perline=12">
+  </picture>
+</p>
+
+<h3 align="center">Tooling</h3>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://go-skill-icons.vercel.app/api/icons?i=vscode%2Cgit%2Cgithub%2Cnpm%2Cvite%2Cpostman%2Cfigma%2Cpwa%2Cvercel&theme=dark&perline=12">
+    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=vscode%2Cgit%2Cgithub%2Cnpm%2Cvite%2Cpostman%2Cfigma%2Cpwa%2Cvercel&theme=light&perline=12">
+    <img alt="VS Code, Git, GitHub, npm, Vite, Postman, Figma, PWA, Vercel" src="https://go-skill-icons.vercel.app/api/icons?i=vscode%2Cgit%2Cgithub%2Cnpm%2Cvite%2Cpostman%2Cfigma%2Cpwa%2Cvercel&theme=dark&perline=12">
   </picture>
 </p>
 
@@ -90,4 +115,20 @@ My core toolkit is **React, Next.js**. I care about the details behind a great e
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg">
     <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" alt="Snake Animation" />
   </picture>
+</p>
+
+---
+
+## 🤝 Let’s Connect
+
+<h3 align="center">Let’s build something great together.</h3>
+<p align="center">
+  Have a project idea, a collaboration in mind, or just want to talk front-end?<br />
+  My inbox is always open.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/shayan-rezaei-dev"><img src="https://img.shields.io/badge/Connect_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://t.me/shayanrezaei79"><img src="https://img.shields.io/badge/Message_on-Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="mailto:shayanrezaei.dev@gmail.com"><img src="https://img.shields.io/badge/Send_an-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
