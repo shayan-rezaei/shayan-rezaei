@@ -39,7 +39,7 @@ My core toolkit is **React, Next.js**. I care about the details behind a great e
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=html,css,tailwind,js,ts,react,next,reactrouter,tanstack,zustand,git,github&amp;theme=dark&amp;perline=9" alt="HTML, CSS, Tailwind CSS, JavaScript, TypeScript, React, Next.js, React Router, TanStack Query, Zustand, Git, and GitHub" />
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=html,css,tailwind,js,ts,react,next,reactrouter,tanstack,zustand,pwa,git,github&amp;theme=dark&amp;perline=9" alt="HTML, CSS, Tailwind CSS, JavaScript, TypeScript, React, Next.js, React Router, TanStack Query, Zustand, PWA, Git," />
 </p>
 
 ---
