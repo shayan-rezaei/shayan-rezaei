@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=17&amp;duration=2800&amp;pause=900&amp;color=67E8F9&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=45&amp;lines=Building+clear%2C+fast+web+experiences;React+%E2%80%A2+Next.js;Thoughtful+interfaces.+Maintainable+code." alt="Building clear, fast web experiences with React, Next.js" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=900&color=67E8F9&center=true&vCenter=true&width=760&height=45&lines=Building+clear%2C+fast+web+experiences;React+%E2%80%A2+Next.js;Thoughtful+interfaces.+Maintainable+code." alt="Building clear, fast web experiences with React, Next.js" />
 </p>
 
 ---
@@ -25,7 +25,7 @@ My core toolkit is **React, Next.js**. I care about the details behind a great e
 <table>
   <tr>
     <td width="33%"><strong>🧭 Product-minded UI</strong><br />Clear flows and interfaces that make the next step obvious.</td>
-    <td width="33%"><strong>🧱 front-end foundations</strong><br />Reusable components and state that stays easy to reason about.</td>
+    <td width="33%"><strong>🧱 Front-end foundations</strong><br />Reusable components and state that stays easy to reason about.</td>
     <td width="33%"><strong>⚡ Quality in the details</strong><br />Accessible interactions, responsive layouts, and performance.</td>
   </tr>
 </table>
@@ -39,7 +39,11 @@ My core toolkit is **React, Next.js**. I care about the details behind a great e
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=html,css,tailwind,js,ts,react,next,reactrouter,tanstack,zustand,pwa,git&amp;theme=dark&amp;perline=9" alt="HTML, CSS, Tailwind CSS, JavaScript, TypeScript, React, Next.js, React Router, TanStack Query, Zustand, PWA and Git" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://go-skill-icons.vercel.app/api/icons?i=html%2Ccss%2Ctailwind%2Cjs%2Cts%2Creact%2Cnext%2Creactrouter%2Ctanstack%2Czustand%2Cpwa%2Cgit&theme=dark&perline=12">
+    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=html%2Ccss%2Ctailwind%2Cjs%2Cts%2Creact%2Cnext%2Creactrouter%2Ctanstack%2Czustand%2Cpwa%2Cgit&theme=light&perline=12">
+    <img alt="HTML, CSS, Tailwind CSS, JavaScript, TypeScript, React, Next.js, React Router, TanStack Query, Zustand, PWA and Git" src="https://go-skill-icons.vercel.app/api/icons?i=html%2Ccss%2Ctailwind%2Cjs%2Cts%2Creact%2Cnext%2Creactrouter%2Ctanstack%2Czustand%2Cpwa%2Cgit&theme=dark&perline=12">
+  </picture>
 </p>
 
 ---
@@ -48,19 +52,19 @@ My core toolkit is **React, Next.js**. I care about the details behind a great e
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=shayan-rezaei&amp;show_icons=true&amp;hide_border=true&amp;rank_icon=github&amp;bg_color=0B1020&amp;title_color=67E8F9&amp;icon_color=A78BFA&amp;text_color=CBD5E1" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=shayan-rezaei&amp;show_icons=true&amp;hide_border=true&amp;rank_icon=github&amp;bg_color=F8FAFC&amp;title_color=0284C7&amp;icon_color=7C3AED&amp;text_color=1E293B" />
-    <img height="175" src="https://github-readme-stats.vercel.app/api?username=shayan-rezaei&amp;show_icons=true&amp;hide_border=true&amp;rank_icon=github&amp;bg_color=F8FAFC&amp;title_color=0284C7&amp;icon_color=7C3AED&amp;text_color=1E293B" alt="GitHub stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=shayan-rezaei&show_icons=true&hide_border=true&rank_icon=github&bg_color=0B1020&title_color=67E8F9&icon_color=A78BFA&text_color=CBD5E1">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=shayan-rezaei&show_icons=true&hide_border=true&rank_icon=github&bg_color=F8FAFC&title_color=0284C7&icon_color=7C3AED&text_color=1E293B">
+    <img height="175" src="https://github-readme-stats.vercel.app/api?username=shayan-rezaei&show_icons=true&hide_border=true&rank_icon=github&bg_color=F8FAFC&title_color=0284C7&icon_color=7C3AED&text_color=1E293B" alt="GitHub stats" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=shayan-rezaei&amp;layout=compact&amp;hide_border=true&amp;langs_count=6&amp;bg_color=0B1020&amp;title_color=67E8F9&amp;text_color=CBD5E1" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=shayan-rezaei&amp;layout=compact&amp;hide_border=true&amp;langs_count=6&amp;bg_color=F8FAFC&amp;title_color=0284C7&amp;text_color=1E293B" />
-    <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shayan-rezaei&amp;layout=compact&amp;hide_border=true&amp;langs_count=6&amp;bg_color=F8FAFC&amp;title_color=0284C7&amp;text_color=1E293B" alt="Most used languages" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=shayan-rezaei&layout=compact&hide_border=true&langs_count=6&bg_color=0B1020&title_color=67E8F9&text_color=CBD5E1">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=shayan-rezaei&layout=compact&hide_border=true&langs_count=6&bg_color=F8FAFC&title_color=0284C7&text_color=1E293B">
+    <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shayan-rezaei&layout=compact&hide_border=true&langs_count=6&bg_color=F8FAFC&title_color=0284C7&text_color=1E293B" alt="Most used languages" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=shayan-rezaei&amp;hide_border=true&amp;background=0B1020&amp;ring=67E8F9&amp;fire=A78BFA&amp;currStreakLabel=67E8F9&amp;currStreakNum=F8FAFC&amp;sideNums=E2E8F0&amp;sideLabels=CBD5E1&amp;dates=94A3B8" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=shayan-rezaei&amp;hide_border=true&amp;background=F8FAFC&amp;ring=0284C7&amp;fire=7C3AED&amp;currStreakLabel=0284C7&amp;currStreakNum=0F172A&amp;sideNums=1E293B&amp;sideLabels=334155&amp;dates=64748B" />
-    <img height="175" src="https://streak-stats.demolab.com?user=shayan-rezaei&amp;hide_border=true&amp;background=F8FAFC&amp;ring=0284C7&amp;fire=7C3AED&amp;currStreakLabel=0284C7&amp;currStreakNum=0F172A&amp;sideNums=1E293B&amp;sideLabels=334155&amp;dates=64748B" alt="GitHub contribution streak" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=shayan-rezaei&hide_border=true&background=0B1020&ring=67E8F9&fire=A78BFA&currStreakLabel=67E8F9&currStreakNum=F8FAFC&sideNums=E2E8F0&sideLabels=CBD5E1&dates=94A3B8">
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=shayan-rezaei&hide_border=true&background=F8FAFC&ring=0284C7&fire=7C3AED&currStreakLabel=0284C7&currStreakNum=0F172A&sideNums=1E293B&sideLabels=334155&dates=64748B">
+    <img height="175" src="https://streak-stats.demolab.com?user=shayan-rezaei&hide_border=true&background=F8FAFC&ring=0284C7&fire=7C3AED&currStreakLabel=0284C7&currStreakNum=0F172A&sideNums=1E293B&sideLabels=334155&dates=64748B" alt="GitHub contribution streak" />
   </picture>
 </p>
 
@@ -70,9 +74,9 @@ My core toolkit is **React, Next.js**. I care about the details behind a great e
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://quotes-github-readme.vercel.app/api?type=horizontal&amp;theme=tokyonight" />
-    <source media="(prefers-color-scheme: light)" srcset="https://quotes-github-readme.vercel.app/api?type=horizontal&amp;theme=default" />
-    <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&amp;theme=default" alt="Random Developer Quote" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight">
+    <source media="(prefers-color-scheme: light)" srcset="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=default">
+    <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=default" alt="Random Developer Quote" />
   </picture>
 </p>
 
@@ -82,8 +86,8 @@ My core toolkit is **React, Next.js**. I care about the details behind a great e
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg">
     <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" alt="Snake Animation" />
   </picture>
 </p>
