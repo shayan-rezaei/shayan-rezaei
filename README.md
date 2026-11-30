@@ -95,7 +95,7 @@ I got into front-end because I love the moment when an idea turns into something
 
 ---
 
-## 💬 Random Quotes
+## 💬 Random Dev Quotes
 
 <p align="center">
   <picture>
