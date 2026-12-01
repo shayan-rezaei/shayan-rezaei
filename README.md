@@ -79,17 +79,23 @@ I got into front-end because I love the moment when an idea turns into something
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=shayan-rezaei&show_icons=true&hide_border=true&rank_icon=github&bg_color=0B1020&title_color=67E8F9&icon_color=A78BFA&text_color=CBD5E1">
     <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=shayan-rezaei&show_icons=true&hide_border=true&rank_icon=github&bg_color=F8FAFC&title_color=0284C7&icon_color=7C3AED&text_color=1E293B">
-    <img height="175" src="https://github-readme-stats.vercel.app/api?username=shayan-rezaei&show_icons=true&hide_border=true&rank_icon=github&bg_color=F8FAFC&title_color=0284C7&icon_color=7C3AED&text_color=1E293B" alt="GitHub stats" />
+    <img width="400" src="https://github-readme-stats.vercel.app/api?username=shayan-rezaei&show_icons=true&hide_border=true&rank_icon=github&bg_color=F8FAFC&title_color=0284C7&icon_color=7C3AED&text_color=1E293B" alt="GitHub stats" />
   </picture>
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=shayan-rezaei&layout=compact&hide_border=true&langs_count=6&bg_color=0B1020&title_color=67E8F9&text_color=CBD5E1">
     <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=shayan-rezaei&layout=compact&hide_border=true&langs_count=6&bg_color=F8FAFC&title_color=0284C7&text_color=1E293B">
-    <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shayan-rezaei&layout=compact&hide_border=true&langs_count=6&bg_color=F8FAFC&title_color=0284C7&text_color=1E293B" alt="Most used languages" />
+    <img width="400" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shayan-rezaei&layout=compact&hide_border=true&langs_count=6&bg_color=F8FAFC&title_color=0284C7&text_color=1E293B" alt="Most used languages" />
   </picture>
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=shayan-rezaei&hide_border=true&background=0B1020&ring=67E8F9&fire=A78BFA&currStreakLabel=67E8F9&currStreakNum=F8FAFC&sideNums=E2E8F0&sideLabels=CBD5E1&dates=94A3B8">
     <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=shayan-rezaei&hide_border=true&background=F8FAFC&ring=0284C7&fire=7C3AED&currStreakLabel=0284C7&currStreakNum=0F172A&sideNums=1E293B&sideLabels=334155&dates=64748B">
-    <img height="175" src="https://streak-stats.demolab.com?user=shayan-rezaei&hide_border=true&background=F8FAFC&ring=0284C7&fire=7C3AED&currStreakLabel=0284C7&currStreakNum=0F172A&sideNums=1E293B&sideLabels=334155&dates=64748B" alt="GitHub contribution streak" />
+    <img width="400" src="https://streak-stats.demolab.com?user=shayan-rezaei&hide_border=true&background=F8FAFC&ring=0284C7&fire=7C3AED&currStreakLabel=0284C7&currStreakNum=0F172A&sideNums=1E293B&sideLabels=334155&dates=64748B" alt="GitHub contribution streak" />
   </picture>
 </p>
 
