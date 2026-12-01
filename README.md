@@ -1,4 +1,4 @@
-<h1 align="center">👋 Hey, I’m Shayan Rezaei</h1>
+<h1 align="center">👋 Hi, I’m Shayan Rezaei</h1>
 <p align="center"><strong>Front-End Developer | React • Next.js</strong></p>
 
 <p align="center">
