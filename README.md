@@ -1,8 +1,8 @@
 <h1 align="center">👋 Hi, I’m Shayan Rezaei</h1>
-<p align="center"><strong>Front-End Developer | React • Next.js</strong></p>
+<p align="center"><strong>Front-End Developer | React</strong></p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=900&color=67E8F9&center=true&vCenter=true&width=760&height=45&lines=Building+clear%2C+fast+web+experiences;React+%E2%80%A2+Next.js;Thoughtful+interfaces.+Maintainable+code." alt="Building clear, fast web experiences with React, Next.js" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=900&color=67E8F9&center=true&vCenter=true&width=760&height=45&lines=Building+clear%2C+fast+web+experiences;Thoughtful+interfaces.+Maintainable+code." alt="Building clear, fast web experiences" />
 </p>
 
 ---
@@ -11,7 +11,7 @@
 
 I’m a front-end developer focused on the React ecosystem. I enjoy turning product ideas into interfaces that feel natural to use: clear, responsive, and thoughtfully crafted.
 
-My core toolkit is **React, Next.js**. I care about the details behind a great experience: accessible interactions, reusable components, predictable state, and fast pages.
+My core toolkit is **React**. I care about the details behind a great experience: accessible interactions, reusable components, predictable state, and fast pages.
 
 I got into front-end because I love the moment when an idea turns into something people can actually click, use, and enjoy. I still get a small thrill from seeing a rough sketch become a smooth, working interface, and that feeling is what keeps me learning every day.
 
@@ -29,7 +29,7 @@ I got into front-end because I love the moment when an idea turns into something
 
 ### 🌱 Currently exploring
 
-**Next.js App Router performance** and modern UI patterns. I’m also open to thoughtful front-end collaborations and open-source projects.
+**App Router performance** and modern UI patterns. I’m also open to thoughtful front-end collaborations and open-source projects.
 
 ---
 
