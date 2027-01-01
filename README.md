@@ -107,9 +107,7 @@ I got into front-end because I love the moment when an idea turns into something
       alt="Shayan Rezaei GitHub stats"
     />
   </picture>
-
   <br />
-
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
@@ -138,3 +136,26 @@ I got into front-end because I love the moment when an idea turns into something
     />
   </picture>
 </p>
+
+---
+
+## 🤝 Let’s Connect
+
+<div align="center">
+<h3>Let’s build something great together.</h3>
+<p>
+  Have a project idea, a collaboration in mind, or just want to talk front-end?<br />
+  My inbox is always open.
+</p>
+<p>
+  <a href="https://www.linkedin.com/in/shayan-rezaei-dev">
+    <img src="https://img.shields.io/badge/Connect_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://t.me/shayanrezaei79">
+    <img src="https://img.shields.io/badge/Message_on-Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
+  </a>
+  <a href="mailto:shayanrezaei.dev@gmail.com">
+    <img src="https://img.shields.io/badge/Send_an-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
+</div>
