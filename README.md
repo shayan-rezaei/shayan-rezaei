@@ -41,13 +41,6 @@ I got into front-end because I love the moment when an idea turns into something
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark&perline=12" alt="React, Next.js, Tailwind CSS" />
   </a>
-  <img src="https://cdn.simpleicons.org/reactrouter/CA4245" width="48" height="48" alt="React Router" />
-</p>
-
-<h3 align="center">State & Data</h3>
-<p align="center">
-  <img src="https://cdn.simpleicons.org/reactquery/FF4154" width="48" height="48" alt="TanStack Query" />
-  <img src="https://cdn.simpleicons.org/react/61DAFB" width="48" height="48" alt="Zustand" />
 </p>
 
 <h3 align="center">Tools</h3>
@@ -55,15 +48,6 @@ I got into front-end because I love the moment when an idea turns into something
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=vscode,git,github,vite&theme=dark&perline=12" alt="VS Code, Git, GitHub, Vite" />
   </a>
-  <img src="https://cdn.simpleicons.org/npm/CB3837" width="48" height="48" alt="npm" />
-</p>
-
----
-
-## 🔥 Activity Heatmap
-
-<p align="center">
-  <img src="./heatmap.svg" alt="GitHub Activity Heatmap" width="100%" />
 </p>
 
 ---
@@ -77,18 +61,6 @@ I got into front-end because I love the moment when an idea turns into something
 ![Top Languages](https://www.gitskins.com/api/section/stack?username=shayan-rezaei&theme=github-dark&mode=dark)
 
 </div>
-
----
-
-## 💬 Random Dev Quotes
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight">
-    <source media="(prefers-color-scheme: light)" srcset="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=default">
-    <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=default" alt="Random Developer Quote" />
-  </picture>
-</p>
 
 ---
 
