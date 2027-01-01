@@ -1,6 +1,6 @@
 <h1 align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&duration=3000&pause=500&center=true&vCenter=true&width=435&lines=%F0%9F%91%8B+Hi%2C+I%E2%80%99m+Shayan+Rezaei;Front-End+Developer+%7C+React" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&duration=3000&pause=500&center=true&vCenter=true&width=520&lines=%F0%9F%91%8B+Hi%2C+I%E2%80%99m+Shayan+Rezaei;%E2%9A%9B+Front-End+Developer+%7C+React" alt="Typing SVG" />
   </a>
 </h1>
 
