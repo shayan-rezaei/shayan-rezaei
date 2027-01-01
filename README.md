@@ -2,10 +2,19 @@
 <p align="center"><strong>Front-End Developer | React</strong></p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=900&color=67E8F9&center=true&vCenter=true&width=760&height=45&lines=Building+clear%2C+fast+web+experiences;Thoughtful+interfaces.+Maintainable+code." alt="Building clear, fast web experiences" />
+  <img
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=17&amp;duration=2800&amp;pause=900&amp;color=67E8F9&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=45&amp;lines=Building+clear%2C+fast+web+experiences;Thoughtful+interfaces.+Maintainable+code."
+    alt="Building clear, fast web experiences"
+  />
 </p>
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+<p align="center">
+  <img
+    src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif"
+    alt="Animated pixel-art workspace"
+    width="640"
+  />
+</p>
 
 ---
 
@@ -22,7 +31,11 @@ I got into front-end because I love the moment when an idea turns into something
 ## 🚀 Projects in practice
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=shayan-rezaei&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F226903649%3Fu%3Deaa9864b7f184f8c49cc1e4105d4d43cb70a72c0%26v%3D4" alt="shayan-rezaei projects visual" width="100%" />
+  <img
+    src="https://www.gitskins.com/api/section/projects?username=shayan-rezaei&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F226903649%3Fu%3Deaa9864b7f184f8c49cc1e4105d4d43cb70a72c0%26v%3D4"
+    alt="Shayan Rezaei's projects"
+    width="100%"
+  />
 </p>
 
 ---
@@ -32,21 +45,30 @@ I got into front-end because I love the moment when an idea turns into something
 <h3 align="center">Core</h3>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,ts&theme=dark&perline=12" alt="HTML, CSS, JavaScript, TypeScript" />
+    <img
+      src="https://skillicons.dev/icons?i=html,css,js,ts&amp;theme=dark&amp;perline=12"
+      alt="HTML, CSS, JavaScript, TypeScript"
+    />
   </a>
 </p>
 
-<h3 align="center">Frameworks & Libraries</h3>
+<h3 align="center">Frameworks &amp; Libraries</h3>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark&perline=12" alt="React, Next.js, Tailwind CSS" />
+    <img
+      src="https://skillicons.dev/icons?i=react,nextjs,tailwind&amp;theme=dark&amp;perline=12"
+      alt="React, Next.js, Tailwind CSS"
+    />
   </a>
 </p>
 
 <h3 align="center">Tools</h3>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=vscode,git,github,vite&theme=dark&perline=12" alt="VS Code, Git, GitHub, Vite" />
+    <img
+      src="https://skillicons.dev/icons?i=vscode,git,github,vite&amp;theme=dark&amp;perline=12"
+      alt="VS Code, Git, GitHub, Vite"
+    />
   </a>
 </p>
 
@@ -55,11 +77,15 @@ I got into front-end because I love the moment when an idea turns into something
 ## 📊 GitHub Stats
 
 <div align="center">
-
-![Shayan Rezaei GitHub stats](https://www.gitskins.com/api/section/stats?username=shayan-rezaei&theme=github-dark&mode=dark)
-
-![Top Languages](https://www.gitskins.com/api/section/stack?username=shayan-rezaei&theme=github-dark&mode=dark)
-
+  <img
+    src="https://www.gitskins.com/api/section/stats?username=shayan-rezaei&amp;theme=github-dark&amp;mode=dark"
+    alt="Shayan Rezaei GitHub stats"
+  />
+  <br />
+  <img
+    src="https://www.gitskins.com/api/section/stack?username=shayan-rezaei&amp;theme=github-dark&amp;mode=dark"
+    alt="Top languages"
+  />
 </div>
 
 ---
@@ -68,9 +94,18 @@ I got into front-end because I love the moment when an idea turns into something
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg">
-    <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" alt="Snake Animation" />
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg"
+    />
+    <img
+      src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg"
+      alt="Snake Animation"
+    />
   </picture>
 </p>
 
@@ -85,7 +120,22 @@ I got into front-end because I love the moment when an idea turns into something
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/shayan-rezaei-dev"><img src="https://img.shields.io/badge/Connect_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://t.me/shayanrezaei79"><img src="https://img.shields.io/badge/Message_on-Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
-  <a href="mailto:shayanrezaei.dev@gmail.com"><img src="https://img.shields.io/badge/Send_an-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/shayan-rezaei-dev">
+    <img
+      src="https://img.shields.io/badge/Connect_on-LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"
+      alt="LinkedIn"
+    />
+  </a>
+  <a href="https://t.me/shayanrezaei79">
+    <img
+      src="https://img.shields.io/badge/Message_on-Telegram-26A5E4?style=for-the-badge&amp;logo=telegram&amp;logoColor=white"
+      alt="Telegram"
+    />
+  </a>
+  <a href="mailto:shayanrezaei.dev@gmail.com">
+    <img
+      src="https://img.shields.io/badge/Send_an-Email-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"
+      alt="Email"
+    />
+  </a>
 </p>
