@@ -50,10 +50,10 @@ I got into front-end because I love the moment when an idea turns into something
     <picture>
       <source
         media="(prefers-color-scheme: dark)"
-        srcset="https://skillicons.dev/icons?i=html,css,js,ts&theme=dark&perline=12"
+        srcset="https://skillicons.dev/icons?i=html%2Ccss%2Cjs%2Cts&amp;theme=dark&amp;perline=12"
       />
       <img
-        src="https://skillicons.dev/icons?i=html,css,js,ts&theme=light&perline=12"
+        src="https://skillicons.dev/icons?i=html%2Ccss%2Cjs%2Cts&amp;theme=light&amp;perline=12"
         alt="HTML, CSS, JavaScript, TypeScript"
       />
     </picture>
@@ -66,10 +66,10 @@ I got into front-end because I love the moment when an idea turns into something
     <picture>
       <source
         media="(prefers-color-scheme: dark)"
-        srcset="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark&perline=12"
+        srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Ctailwind&amp;theme=dark&amp;perline=12"
       />
       <img
-        src="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=light&perline=12"
+        src="https://skillicons.dev/icons?i=react%2Cnextjs%2Ctailwind&amp;theme=light&amp;perline=12"
         alt="React, Next.js, Tailwind CSS"
       />
     </picture>
@@ -82,10 +82,10 @@ I got into front-end because I love the moment when an idea turns into something
     <picture>
       <source
         media="(prefers-color-scheme: dark)"
-        srcset="https://skillicons.dev/icons?i=vscode,git,github,vite&theme=dark&perline=12"
+        srcset="https://skillicons.dev/icons?i=vscode%2Cgit%2Cgithub%2Cvite&amp;theme=dark&amp;perline=12"
       />
       <img
-        src="https://skillicons.dev/icons?i=vscode,git,github,vite&theme=light&perline=12"
+        src="https://skillicons.dev/icons?i=vscode%2Cgit%2Cgithub%2Cvite&amp;theme=light&amp;perline=12"
         alt="VS Code, Git, GitHub, Vite"
       />
     </picture>
