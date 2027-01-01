@@ -47,48 +47,21 @@ I got into front-end because I love the moment when an idea turns into something
 <h3 align="center">Core</h3>
 <p align="center">
   <a href="https://skillicons.dev">
-    <picture>
-      <source
-        media="(prefers-color-scheme: dark)"
-        srcset="https://skillicons.dev/icons?i=html,css,js,ts&amp;theme=dark&amp;perline=12"
-      />
-      <img
-        src="https://skillicons.dev/icons?i=html,css,js,ts&amp;theme=light&amp;perline=12"
-        alt="HTML, CSS, JavaScript, TypeScript"
-      />
-    </picture>
+    <img src="https://skillicons.dev/icons?i=html,css,js,ts&theme=dark&perline=12" alt="HTML, CSS, JavaScript, TypeScript" />
   </a>
 </p>
 
 <h3 align="center">Frameworks &amp; Libraries</h3>
 <p align="center">
   <a href="https://skillicons.dev">
-    <picture>
-      <source
-        media="(prefers-color-scheme: dark)"
-        srcset="https://skillicons.dev/icons?i=react,nextjs,tailwind&amp;theme=dark&amp;perline=12"
-      />
-      <img
-        src="https://skillicons.dev/icons?i=react,nextjs,tailwind&amp;theme=light&amp;perline=12"
-        alt="React, Next.js, Tailwind CSS"
-      />
-    </picture>
+    <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark&perline=12" alt="React, Next.js, Tailwind CSS" />
   </a>
 </p>
 
 <h3 align="center">Tools</h3>
 <p align="center">
   <a href="https://skillicons.dev">
-    <picture>
-      <source
-        media="(prefers-color-scheme: dark)"
-        srcset="https://skillicons.dev/icons?i=vscode,git,github,vite&amp;theme=dark&amp;perline=12"
-      />
-      <img
-        src="https://skillicons.dev/icons?i=vscode,git,github,vite&amp;theme=light&amp;perline=12"
-        alt="VS Code, Git, GitHub, Vite"
-      />
-    </picture>
+    <img src="https://skillicons.dev/icons?i=vscode,git,github,vite&theme=dark&perline=12" alt="VS Code, Git, GitHub, Vite" />
   </a>
 </p>
 
