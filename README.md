@@ -1,3 +1,5 @@
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+
 <h1 align="center">👋 Hi, I’m Shayan Rezaei</h1>
 <p align="center"><strong>Front-End Developer | React</strong></p>
 
@@ -15,21 +17,13 @@ My core toolkit is **React**. I care about the details behind a great experience
 
 I got into front-end because I love the moment when an idea turns into something people can actually click, use, and enjoy. I still get a small thrill from seeing a rough sketch become a smooth, working interface, and that feeling is what keeps me learning every day.
 
-<p align="center"><sub>MY UI COMPASS</sub><br /><strong>Clarity → Consistency → Performance → Polish</strong></p>
+---
 
-### ✨ What I care about
+## 🚀 Projects in practice
 
-<table>
-  <tr>
-    <td width="33%"><strong>🧭 Product-minded UI</strong><br />Clear flows and interfaces that make the next step obvious.</td>
-    <td width="33%"><strong>🧱 Front-end foundations</strong><br />Reusable components and state that stays easy to reason about.</td>
-    <td width="33%"><strong>⚡ Quality in the details</strong><br />Accessible interactions, responsive layouts, and performance.</td>
-  </tr>
-</table>
-
-### 🌱 Currently exploring
-
-**App Router performance** and modern UI patterns. I’m also open to thoughtful front-end collaborations and open-source projects.
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=shayan-rezaei&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F226903649%3Fu%3Deaa9864b7f184f8c49cc1e4105d4d43cb70a72c0%26v%3D4" alt="shayan-rezaei projects visual" width="100%" />
+</p>
 
 ---
 
@@ -37,67 +31,52 @@ I got into front-end because I love the moment when an idea turns into something
 
 <h3 align="center">Core</h3>
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://go-skill-icons.vercel.app/api/icons?i=html%2Ccss%2Cjs%2Cts&theme=dark&perline=12">
-    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=html%2Ccss%2Cjs%2Cts&theme=light&perline=12">
-    <img alt="HTML, CSS, JavaScript, TypeScript" src="https://go-skill-icons.vercel.app/api/icons?i=html%2Ccss%2Cjs%2Cts&theme=dark&perline=12">
-  </picture>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=html,css,js,ts&theme=dark&perline=12" alt="HTML, CSS, JavaScript, TypeScript" />
+  </a>
 </p>
 
 <h3 align="center">Frameworks & Libraries</h3>
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://go-skill-icons.vercel.app/api/icons?i=react%2Cnext%2Ctailwind%2Creactrouter&theme=dark&perline=12">
-    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=react%2Cnext%2Ctailwind%2Creactrouter&theme=light&perline=12">
-    <img alt="React, Next.js, Tailwind CSS, React Router" src="https://go-skill-icons.vercel.app/api/icons?i=react%2Cnext%2Ctailwind%2Creactrouter&theme=dark&perline=12">
-  </picture>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark&perline=12" alt="React, Next.js, Tailwind CSS" />
+  </a>
+  <img src="https://cdn.simpleicons.org/reactrouter/CA4245" width="48" height="48" alt="React Router" />
 </p>
 
 <h3 align="center">State & Data</h3>
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://go-skill-icons.vercel.app/api/icons?i=tanstack%2Czustand&theme=dark&perline=12">
-    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=tanstack%2Czustand&theme=light&perline=12">
-    <img alt="TanStack Query, Zustand" src="https://go-skill-icons.vercel.app/api/icons?i=tanstack%2Czustand&theme=dark&perline=12">
-  </picture>
+  <img src="https://cdn.simpleicons.org/reactquery/FF4154" width="48" height="48" alt="TanStack Query" />
+  <img src="https://cdn.simpleicons.org/react/61DAFB" width="48" height="48" alt="Zustand" />
 </p>
 
 <h3 align="center">Tools</h3>
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://go-skill-icons.vercel.app/api/icons?i=vscode%2Cgit%2Cgithub%2Cnpm%2Cvite&theme=dark&perline=12">
-    <source media="(prefers-color-scheme: light)" srcset="https://go-skill-icons.vercel.app/api/icons?i=vscode%2Cgit%2Cgithub%2Cnpm%2Cvite&theme=light&perline=12">
-    <img alt="VS Code, Git, GitHub, npm, Vite" src="https://go-skill-icons.vercel.app/api/icons?i=vscode%2Cgit%2Cgithub%2Cnpm%2Cvite&theme=dark&perline=12">
-  </picture>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=vscode,git,github,vite&theme=dark&perline=12" alt="VS Code, Git, GitHub, Vite" />
+  </a>
+  <img src="https://cdn.simpleicons.org/npm/CB3837" width="48" height="48" alt="npm" />
+</p>
+
+---
+
+## 🔥 Activity Heatmap
+
+<p align="center">
+  <img src="./heatmap.svg" alt="GitHub Activity Heatmap" width="100%" />
 </p>
 
 ---
 
 ## 📊 GitHub Stats
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=shayan-rezaei&show_icons=true&hide_border=true&rank_icon=github&bg_color=0B1020&title_color=67E8F9&icon_color=A78BFA&text_color=CBD5E1">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=shayan-rezaei&show_icons=true&hide_border=true&rank_icon=github&bg_color=F8FAFC&title_color=0284C7&icon_color=7C3AED&text_color=1E293B">
-    <img width="400" src="https://github-readme-stats.vercel.app/api?username=shayan-rezaei&show_icons=true&hide_border=true&rank_icon=github&bg_color=F8FAFC&title_color=0284C7&icon_color=7C3AED&text_color=1E293B" alt="GitHub stats" />
-  </picture>
-</p>
+<div align="center">
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=shayan-rezaei&layout=compact&hide_border=true&langs_count=6&bg_color=0B1020&title_color=67E8F9&text_color=CBD5E1">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=shayan-rezaei&layout=compact&hide_border=true&langs_count=6&bg_color=F8FAFC&title_color=0284C7&text_color=1E293B">
-    <img width="400" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shayan-rezaei&layout=compact&hide_border=true&langs_count=6&bg_color=F8FAFC&title_color=0284C7&text_color=1E293B" alt="Most used languages" />
-  </picture>
-</p>
+![Shayan Rezaei GitHub stats](https://www.gitskins.com/api/section/stats?username=shayan-rezaei&theme=github-dark&mode=dark)
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=shayan-rezaei&hide_border=true&background=0B1020&ring=67E8F9&fire=A78BFA&currStreakLabel=67E8F9&currStreakNum=F8FAFC&sideNums=E2E8F0&sideLabels=CBD5E1&dates=94A3B8">
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=shayan-rezaei&hide_border=true&background=F8FAFC&ring=0284C7&fire=7C3AED&currStreakLabel=0284C7&currStreakNum=0F172A&sideNums=1E293B&sideLabels=334155&dates=64748B">
-    <img width="400" src="https://streak-stats.demolab.com?user=shayan-rezaei&hide_border=true&background=F8FAFC&ring=0284C7&fire=7C3AED&currStreakLabel=0284C7&currStreakNum=0F172A&sideNums=1E293B&sideLabels=334155&dates=64748B" alt="GitHub contribution streak" />
-  </picture>
-</p>
+![Top Languages](https://www.gitskins.com/api/section/stack?username=shayan-rezaei&theme=github-dark&mode=dark)
+
+</div>
 
 ---
 
