@@ -1,4 +1,12 @@
-<h1 align="center">👋 Hi, I’m Shayan Rezaei</h1>
+<h1 align="center">
+  <img
+    src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif"
+    alt="Waving hand"
+    width="36"
+    height="36"
+  />
+  Hi, I’m Shayan Rezaei
+</h1>
 <p align="center"><strong>Front-End Developer | React</strong></p>
 
 <p align="center">
