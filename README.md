@@ -1,20 +1,7 @@
 <h1 align="center">
-  <img
-    src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif"
-    alt="Waving hand"
-    width="36"
-    height="36"
-  />
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=18&amp;duration=2800&amp;pause=900&amp;color=67E8F9&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=50&amp;lines=Hi%2C+I%E2%80%99m+Shayan+Rezaei;Front-End+Developer+%7C+React"
-    />
-    <img
-      src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=18&amp;duration=2800&amp;pause=900&amp;color=0E7490&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=50&amp;lines=Hi%2C+I%E2%80%99m+Shayan+Rezaei;Front-End+Developer+%7C+React"
-      alt="Hi, I’m Shayan Rezaei | Front-End Developer | React"
-    />
-  </picture>
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&duration=3000&pause=500&center=true&vCenter=true&width=435&lines=%F0%9F%91%8B+Hi%2C+I%E2%80%99m+Shayan+Rezaei;Front-End+Developer+%7C+React" alt="Typing SVG" />
+  </a>
 </h1>
 
 <p align="center">
