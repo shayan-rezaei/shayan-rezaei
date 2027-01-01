@@ -1,7 +1,7 @@
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
-
 <h1 align="center">👋 Hi, I’m Shayan Rezaei</h1>
 <p align="center"><strong>Front-End Developer | React</strong></p>
+
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=900&color=67E8F9&center=true&vCenter=true&width=760&height=45&lines=Building+clear%2C+fast+web+experiences;Thoughtful+interfaces.+Maintainable+code." alt="Building clear, fast web experiences" />
